@@ -1,0 +1,14 @@
+E:\VS code\Implicit\bin\Debug\net9.0\Implicit.exe
+E:\VS code\Implicit\bin\Debug\net9.0\Implicit.deps.json
+E:\VS code\Implicit\bin\Debug\net9.0\Implicit.runtimeconfig.json
+E:\VS code\Implicit\bin\Debug\net9.0\Implicit.dll
+E:\VS code\Implicit\bin\Debug\net9.0\Implicit.pdb
+E:\VS code\Implicit\obj\Debug\net9.0\Implicit.GeneratedMSBuildEditorConfig.editorconfig
+E:\VS code\Implicit\obj\Debug\net9.0\Implicit.AssemblyInfoInputs.cache
+E:\VS code\Implicit\obj\Debug\net9.0\Implicit.AssemblyInfo.cs
+E:\VS code\Implicit\obj\Debug\net9.0\Implicit.csproj.CoreCompileInputs.cache
+E:\VS code\Implicit\obj\Debug\net9.0\Implicit.dll
+E:\VS code\Implicit\obj\Debug\net9.0\refint\Implicit.dll
+E:\VS code\Implicit\obj\Debug\net9.0\Implicit.pdb
+E:\VS code\Implicit\obj\Debug\net9.0\Implicit.genruntimeconfig.cache
+E:\VS code\Implicit\obj\Debug\net9.0\ref\Implicit.dll

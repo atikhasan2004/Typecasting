@@ -1,0 +1,28 @@
+C:\Users\ASUS\Explicit\bin\Debug\net9.0\Explicit.exe
+C:\Users\ASUS\Explicit\bin\Debug\net9.0\Explicit.deps.json
+C:\Users\ASUS\Explicit\bin\Debug\net9.0\Explicit.runtimeconfig.json
+C:\Users\ASUS\Explicit\bin\Debug\net9.0\Explicit.dll
+C:\Users\ASUS\Explicit\bin\Debug\net9.0\Explicit.pdb
+C:\Users\ASUS\Explicit\obj\Debug\net9.0\Explicit.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ASUS\Explicit\obj\Debug\net9.0\Explicit.AssemblyInfoInputs.cache
+C:\Users\ASUS\Explicit\obj\Debug\net9.0\Explicit.AssemblyInfo.cs
+C:\Users\ASUS\Explicit\obj\Debug\net9.0\Explicit.csproj.CoreCompileInputs.cache
+C:\Users\ASUS\Explicit\obj\Debug\net9.0\Explicit.dll
+C:\Users\ASUS\Explicit\obj\Debug\net9.0\refint\Explicit.dll
+C:\Users\ASUS\Explicit\obj\Debug\net9.0\Explicit.pdb
+C:\Users\ASUS\Explicit\obj\Debug\net9.0\Explicit.genruntimeconfig.cache
+C:\Users\ASUS\Explicit\obj\Debug\net9.0\ref\Explicit.dll
+E:\VS code\Explicit\bin\Debug\net9.0\Explicit.exe
+E:\VS code\Explicit\bin\Debug\net9.0\Explicit.deps.json
+E:\VS code\Explicit\bin\Debug\net9.0\Explicit.runtimeconfig.json
+E:\VS code\Explicit\bin\Debug\net9.0\Explicit.dll
+E:\VS code\Explicit\bin\Debug\net9.0\Explicit.pdb
+E:\VS code\Explicit\obj\Debug\net9.0\Explicit.GeneratedMSBuildEditorConfig.editorconfig
+E:\VS code\Explicit\obj\Debug\net9.0\Explicit.AssemblyInfoInputs.cache
+E:\VS code\Explicit\obj\Debug\net9.0\Explicit.AssemblyInfo.cs
+E:\VS code\Explicit\obj\Debug\net9.0\Explicit.csproj.CoreCompileInputs.cache
+E:\VS code\Explicit\obj\Debug\net9.0\Explicit.dll
+E:\VS code\Explicit\obj\Debug\net9.0\refint\Explicit.dll
+E:\VS code\Explicit\obj\Debug\net9.0\Explicit.pdb
+E:\VS code\Explicit\obj\Debug\net9.0\Explicit.genruntimeconfig.cache
+E:\VS code\Explicit\obj\Debug\net9.0\ref\Explicit.dll
